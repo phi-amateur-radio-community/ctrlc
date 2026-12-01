@@ -7,7 +7,7 @@
 // For Unix.
 
 
-#include <self/CtrlC.hpp>
+#include <ctrlc/CtrlC.hpp>
 
 #include <csignal>
 #include <stdexcept>

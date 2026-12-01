@@ -7,7 +7,7 @@
 // For Windows.
 
 
-#include <self/CtrlC.hpp>
+#include <ctrlc/CtrlC.hpp>
 
 #include <windows.h>
 #include <stdexcept>
