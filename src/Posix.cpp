@@ -22,7 +22,7 @@ namespace CtrlC
         bool initialized = false;
     }
 
-    void init()
+    void Init()
     {
         if (initialized)
         {

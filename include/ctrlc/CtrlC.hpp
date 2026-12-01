@@ -11,6 +11,6 @@
 
 namespace CtrlC
 {
-    void init();
-    void wait();
+    void Init();
+    void Wait();
 }

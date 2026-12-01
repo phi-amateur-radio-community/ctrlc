@@ -32,9 +32,9 @@ namespace CtrlC
         }
     }
 
-    void init() {}
+    void Init() {}
 
-    void wait()
+    void Wait()
     {
         const HANDLE event = CreateEventW(
             nullptr,
