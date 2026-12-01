@@ -10,7 +10,7 @@
 #include <iostream>
 #include <thread>
 
-#include <self/CtrlC.hpp>
+#include <ctrlc//CtrlC.hpp>
 
 int main(const int argc, char* argv[])
 {
