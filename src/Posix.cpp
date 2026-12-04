@@ -46,7 +46,7 @@ namespace CtrlC
         initialized = true;
     }
 
-    void wait()
+    void Wait()
     {
         if (!initialized)
         {
